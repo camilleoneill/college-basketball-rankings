@@ -1,0 +1,95 @@
+# Runs the Top 25 pipeline on GitHub's servers and publishes the page to GitHub Pages.
+#
+#   Monday    full run: download the weekend's games, refit the season, publish the page,
+#             and commit the new snapshot back to the repository.
+#   Thursday  download only: spreads ESPN requests across the week and keeps the
+#             download cache fresh (GitHub drops caches unused for 7 days).
+#   Manual    "Run workflow" button on the Actions tab (full run).
+name: Weekly Top 25
+
+on:
+  schedule:
+    - cron: "0 11 * * 1"   # Monday 11:00 UTC = 6am Eastern (Nov–Mar)
+    - cron: "0 11 * * 4"   # Thursday 11:00 UTC, download only
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit snapshots and the page
+  pages: write      # publish to GitHub Pages
+  id-token: write   # required by the Pages deploy action
+
+concurrency:
+  group: weekly-top25
+  cancel-in-progress: false
+
+env:
+  DOWNLOAD_ONLY: ${{ github.event.schedule == '0 11 * * 4' }}
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run tests
+        run: python -m pytest -q
+
+      # The raw ESPN download cache (~150 MB) is not in git. Without it, a run
+      # re-downloads the whole season, which is slow and hard on ESPN.
+      - name: Restore ESPN download cache
+        uses: actions/cache/restore@v4
+        with:
+          path: data/raw
+          key: espn-raw-${{ github.run_id }}
+          restore-keys: espn-raw-
+
+      - name: Download games only (Thursday)
+        if: env.DOWNLOAD_ONLY == 'true'
+        run: python run_weekly.py --only ingest
+
+      - name: Full weekly run
+        if: env.DOWNLOAD_ONLY != 'true'
+        run: python run_weekly.py
+
+      - name: Save ESPN download cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/raw
+          key: espn-raw-${{ github.run_id }}
+
+      - name: Commit page and snapshot
+        if: env.DOWNLOAD_ONLY != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898281+github-actions[bot]@users.noreply.github.com"
+          git add docs data/snapshots
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit."
+          else
+            git commit -m "Top 25: games through $(date -u -d yesterday +%F)"
+            git push
+          fi
+
+      - name: Prepare Pages upload
+        if: env.DOWNLOAD_ONLY != 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Publish to GitHub Pages
+        if: env.DOWNLOAD_ONLY != 'true'
+        id: deploy
+        uses: actions/deploy-pages@v4

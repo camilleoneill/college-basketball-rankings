@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<meta name="description" content="A weekly men's college basketball Top 25 built from résumé (wins above benchmark) and opponent-adjusted efficiency.">
+<style>
+  :root {
+    --bg: #f6f5f2; --surface: #ffffff; --ink: #17181a; --muted: #6b6e75; --faint: #9a9da3;
+    --line: #e4e2dd; --accent: #d9480f; --accent-soft: #fff0e8;
+    --up: #2b8a3e; --down: #c92a2a; --bar: #d9480f; --bar-bg: #efedea;
+    --radius: 10px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121315; --surface: #1b1c1f; --ink: #ecedee; --muted: #9b9ea4; --faint: #6f7278;
+      --line: #2b2d31; --accent: #ff7a3d; --accent-soft: #2a1d16;
+      --up: #51cf66; --down: #ff6b6b; --bar: #ff7a3d; --bar-bg: #2b2d31;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+  .eyebrow { color: var(--accent); font-weight: 700; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+  h1 { margin: 4px 0 4px; font-size: 34px; line-height: 1.1; letter-spacing: -.02em; }
+  .sub { color: var(--muted); margin: 0; }
+  .controls { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; }
+  select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line);
+           border-radius: 8px; padding: 6px 10px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  table { width: 100%; border-collapse: collapse; }
+  thead th { text-align: left; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+             color: var(--faint); padding: 12px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  th.num, td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tbody tr.team { cursor: pointer; }
+  tbody tr.team:hover td { background: var(--accent-soft); }
+  tbody td { padding: 10px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  tbody tr.team.open td { background: var(--accent-soft); border-bottom-color: transparent; }
+  .rk { font-weight: 800; font-size: 18px; width: 44px; text-align: center; font-variant-numeric: tabular-nums; }
+  .mv { width: 46px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+  .mv.up { color: var(--up); } .mv.down { color: var(--down); } .mv.same { color: var(--faint); }
+  .mv.new { color: var(--accent); letter-spacing: .04em; }
+  .teamcell { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  .logo { width: 28px; height: 28px; object-fit: contain; flex: none; }
+  .tname { font-weight: 650; }
+  .tconf { color: var(--muted); font-size: 12px; }
+  .pill { display: inline-block; min-width: 34px; text-align: center; padding: 1px 6px; border-radius: 999px;
+          background: var(--bar-bg); font-size: 12px; font-variant-numeric: tabular-nums; color: var(--muted); }
+  .divider td { padding: 8px 10px; background: var(--bg); color: var(--faint); font-size: 11px; font-weight: 600;
+                letter-spacing: .08em; text-transform: uppercase; border-bottom: 1px solid var(--line); }
+  tr.detail td { padding: 0 10px 18px; background: var(--accent-soft); }
+  .detail-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; padding: 6px 6px 0 54px; }
+  .detail-grid h4 { margin: 0 0 8px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .quads { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .quad { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 6px; text-align: center; }
+  .quad b { display: block; font-size: 15px; font-variant-numeric: tabular-nums; }
+  .quad span { font-size: 11px; color: var(--muted); }
+  ul.games { list-style: none; margin: 0; padding: 0; font-size: 13px; }
+  ul.games li { padding: 3px 0; }
+  ul.games li.w::before { content: "W"; color: var(--up); font-weight: 800; margin-right: 6px; }
+  ul.games li.l::before { content: "L"; color: var(--down); font-weight: 800; margin-right: 6px; }
+  .factor { display: grid; grid-template-columns: 92px 1fr 30px; align-items: center; gap: 8px; font-size: 12px; margin-bottom: 5px; }
+  .factor .bar { height: 7px; border-radius: 4px; background: var(--bar-bg); overflow: hidden; }
+  .factor .bar i { display: block; height: 100%; background: var(--bar); border-radius: 4px; }
+  .factor .v { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .facthead { display: flex; justify-content: space-between; font-size: 11px; color: var(--faint); margin: 10px 0 4px; }
+  .kv { font-size: 13px; color: var(--muted); margin-top: 10px; line-height: 1.7; }
+  .kv b { color: var(--ink); font-variant-numeric: tabular-nums; }
+  .dropped { margin: 14px 2px 0; color: var(--muted); font-size: 13px; }
+  section.method { margin-top: 36px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  section.method .card { padding: 18px; }
+  section.method h3 { margin: 0 0 6px; font-size: 15px; }
+  section.method p { margin: 0; color: var(--muted); font-size: 13.5px; }
+  footer { margin-top: 28px; color: var(--faint); font-size: 12px; }
+  footer a { color: inherit; }
+  @media (max-width: 760px) {
+    .hide-sm { display: none; }
+    h1 { font-size: 27px; }
+    .detail-grid { grid-template-columns: 1fr; padding-left: 4px; }
+    section.method { grid-template-columns: 1fr; }
+    tbody td { padding: 9px 6px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <div class="eyebrow">Men's college basketball · __SEASON_LABEL__</div>
+      <h1>Top 25</h1>
+      <p class="sub" id="subtitle"></p>
+    </div>
+    <label class="controls">Week of
+      <select id="week" aria-label="Choose week"></select>
+    </label>
+  </header>
+
+  <div class="card">
+    <table>
+      <thead>
+        <tr>
+          <th class="rk">#</th>
+          <th></th>
+          <th>Team</th>
+          <th class="num">Record</th>
+          <th class="num hide-sm" title="Résumé rank, by Wins Above Benchmark">Résumé</th>
+          <th class="num hide-sm" title="Power rank, by opponent-adjusted efficiency margin">Power</th>
+          <th class="num" title="Wins Above Benchmark: wins beyond what a typical #25 team would expect against this schedule">WAB</th>
+          <th class="num hide-sm" title="Adjusted efficiency margin: points per 100 possessions better than an average D-I team">AdjEM</th>
+          <th class="num hide-sm" title="Quadrant 1 record">Q1</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <p class="dropped" id="dropped"></p>
+
+  <section class="method">
+    <div class="card"><h3>Résumé · __RESUME_PCT__%</h3>
+      <p>Wins Above Benchmark asks, game by game, how likely a typical #<span class="bench"></span> team would have been to win
+      the same game at the same site. Beating good teams on the road earns the most; losing to good teams costs little;
+      losing to bad teams costs the most.</p></div>
+    <div class="card"><h3>Power · __POWER_PCT__%</h3>
+      <p>Opponent-adjusted offense and defense per 100 possessions, fit across every D-I game at once with a home-court
+      term, plus adjusted tempo and the four factors: shooting (eFG%), turnovers, offensive rebounding and free throws.</p></div>
+    <div class="card"><h3>Updated weekly</h3>
+      <p>The whole season is refit from scratch every week, so early results get re-judged as we learn who was actually good.
+      Quadrants use the NCAA's NET cutoffs with this model's own power ranks.</p></div>
+  </section>
+
+  <footer>
+    Game data: ESPN public scoreboards. Built with Python; regenerated each week.
+    <span id="genstamp"></span>
+  </footer>
+</div>
+
+<script>
+const WEEKS = /*__DATA__*/[];
+const FACTORS = [
+  ["Shooting", "adj_efg", "adj_opp_efg"],
+  ["Turnovers", "adj_tov_pct", "adj_opp_tov_pct"],
+  ["Off. rebounds", "adj_orb_pct", "adj_opp_orb_pct"],
+  ["Free throws", "adj_ftr", "adj_opp_ftr"],
+];
+const fmtDate = iso => new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+function movement(t) {
+  if (t.prev_rank === null) return '<span class="mv new">NEW</span>';
+  const d = t.prev_rank - t.rank;
+  if (d > 0) return `<span class="mv up">▲ ${d}</span>`;
+  if (d < 0) return `<span class="mv down">▼ ${-d}</span>`;
+  return '<span class="mv same">–</span>';
+}
+
+function gameList(items, cls) {
+  if (!items.length) return '<li style="color:var(--faint)">None</li>';
+  return items.map(g => `<li class="${cls}">${esc(g.replace(/^[WL] /, ""))}</li>`).join("");
+}
+
+function detail(t) {
+  const quads = t.quadrants.map((q, i) => `<div class="quad"><b>${q[0]}-${q[1]}</b><span>Q${i + 1}</span></div>`).join("");
+  const bar = v => `<div class="bar"><i style="width:${v}%"></i></div><span class="v">${v}</span>`;
+  const factors = FACTORS.map(([label, o, d]) =>
+    `<div class="factor"><span>${label}</span>${bar(t.factors[o])}</div>`).join("");
+  const dfactors = FACTORS.map(([label, o, d]) =>
+    `<div class="factor"><span>${label}</span>${bar(t.factors[d])}</div>`).join("");
+  return `<tr class="detail"><td colspan="9"><div class="detail-grid">
+    <div><h4>Quadrant record</h4><div class="quads">${quads}</div>
+      <div class="kv">Adj. offense <b>${t.adj_o}</b> · Adj. defense <b>${t.adj_d}</b><br>
+      Adj. tempo <b>${t.adj_tempo}</b> · Schedule strength rank <b>${t.sos_rank}</b></div></div>
+    <div><h4>Best wins <span style="text-transform:none;letter-spacing:0;color:var(--faint)">· # = opponent's power rank</span></h4><ul class="games">${gameList(t.best_wins, "w")}</ul>
+      <h4 style="margin-top:14px">Worst losses</h4><ul class="games">${gameList(t.worst_losses, "l")}</ul></div>
+    <div><h4>Four factors · D-I percentile</h4>
+      <div class="facthead"><span>Offense</span><span>100 = best</span></div>${factors}
+      <div class="facthead"><span>Defense</span></div>${dfactors}</div>
+  </div></td></tr>`;
+}
+
+function render(i) {
+  const w = WEEKS[i];
+  document.getElementById("subtitle").textContent =
+    `Games through ${fmtDate(w.games_through || w.as_of)}` + (w.prev_as_of ? ` · movement vs. ${fmtDate(w.prev_as_of)}` : "");
+  document.querySelectorAll(".bench").forEach(el => el.textContent = w.benchmark_rank ?? 25);
+  const rows = [];
+  w.teams.forEach(t => {
+    if (t.rank === 26) rows.push('<tr class="divider"><td colspan="9">Next in line</td></tr>');
+    const logo = t.logo ? `<img class="logo" src="${esc(t.logo)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">` : "";
+    rows.push(`<tr class="team" data-id="${esc(t.team_id)}" tabindex="0" aria-expanded="false">
+      <td class="rk">${t.rank}</td><td>${movement(t)}</td>
+      <td><div class="teamcell">${logo}<div><div class="tname">${esc(t.name)}</div><div class="tconf">${esc(t.conference)}</div></div></div></td>
+      <td class="num">${esc(t.record)}</td>
+      <td class="num hide-sm"><span class="pill">${t.resume_rank}</span></td>
+      <td class="num hide-sm"><span class="pill">${t.power_rank}</span></td>
+      <td class="num">${t.wab > 0 ? "+" : ""}${t.wab.toFixed(2)}</td>
+      <td class="num hide-sm">${t.adj_em > 0 ? "+" : ""}${t.adj_em.toFixed(1)}</td>
+      <td class="num hide-sm">${t.quadrants[0][0]}-${t.quadrants[0][1]}</td></tr>`);
+  });
+  const body = document.getElementById("rows");
+  body.innerHTML = rows.join("");
+  body.querySelectorAll("tr.team").forEach(tr => {
+    const toggle = () => {
+      const open = tr.classList.toggle("open");
+      tr.setAttribute("aria-expanded", open);
+      if (open) tr.insertAdjacentHTML("afterend", detail(w.teams.find(t => t.team_id === tr.dataset.id)));
+      else tr.nextElementSibling?.remove();
+    };
+    tr.addEventListener("click", toggle);
+    tr.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
+  });
+  const dropped = w.dropped_out.map(d => `${esc(d.name)} (${d.prev_rank}${d.rank ? " → " + d.rank : ""})`);
+  document.getElementById("dropped").innerHTML = dropped.length ? `<b>Dropped out:</b> ${dropped.join(", ")}` : "";
+}
+
+const sel = document.getElementById("week");
+WEEKS.forEach((w, i) => sel.add(new Option(fmtDate(w.as_of), i)));
+sel.addEventListener("change", () => render(+sel.value));
+document.getElementById("genstamp").textContent = "Page generated __GENERATED__.";
+if (WEEKS.length) render(0);
+</script>
+</body>
+</html>

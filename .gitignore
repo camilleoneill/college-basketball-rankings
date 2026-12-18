@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Downloaded and generated data. Keep the folder skeleton, not the contents...
+data/**/*
+!data/**/.gitkeep
+# ...except the weekly snapshots: they are the record of each published ranking.
+!data/snapshots/
+!data/snapshots/**

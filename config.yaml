@@ -1,0 +1,55 @@
+# College basketball Top 25 — project settings.
+# Change values here rather than in code.
+
+# ESPN labels a season by the calendar year it ENDS in: 2026-27 season = 2027.
+season: 2027
+# First date to scan for games. Scanning a few empty days early is harmless.
+season_start: 2026-11-01
+
+data_dir: data
+
+ingest:
+  # Always re-pull the last N days of games, so late stat corrections are picked up.
+  refresh_recent_days: 3
+  # Pause between requests to ESPN (seconds). Be polite; this is a free, unofficial feed.
+  # ESPN starts throttling after a few thousand quick requests, so stay gentle.
+  request_delay_seconds: 0.5
+  # Parallel downloads for game box scores.
+  max_workers: 2
+  timeout_seconds: 20
+
+features:
+  # How much more recent games count. A game this many days old counts half as much
+  # as today's game. Leave blank (null) to weight every game equally.
+  # A value is stored on every game now; the Phase 4 models decide how to use it.
+  recency_half_life_days: null
+
+models:
+  # How much the final rank leans on résumé (WAB) vs power rating (AdjEM).
+  # 1.0 = résumé only ("what have you done"), 0.0 = power only ("how good are you").
+  resume_weight: 0.6
+  # Résumé benchmark: WAB asks "would a typical team ranked #N have won this game?"
+  # 25 fits a Top 25; the NCAA's version uses a bubble team (~45).
+  resume_benchmark_rank: 25
+  # Chance the benchmark team beats a non-D-I opponent (they have no rating).
+  non_d1_benchmark_win_prob: 0.99
+  # Ridge shrinkage: how strongly ratings are pulled toward average. Higher = steadier
+  # early in the season but slower to react. Set from the Phase 5 backtest (Dec 2026:
+  # 1.0 beat 0.1, 0.3 and 3.0 over 4 weeks / 1,212 games). Recheck evaluation_report.md
+  # every few weeks.
+  ridge_lambda: 1.0
+  # Spread of actual margins around predicted ones (points); turns margins into win odds.
+  # Set from the backtest's recent misses (Dec 2026: 12.4).
+  margin_sd: 12.4
+
+evaluate:
+  # Backtest: refit each Sunday using only past games, predict the next 7 days.
+  # First Sunday tested is at least this many days after the season's first game.
+  min_days_before_first_cutoff: 14
+  # Settings tried in the search. null = recency weighting off.
+  ridge_lambdas: [0.1, 0.3, 1.0, 3.0]
+  recency_half_lives: [null, 60, 30, 14]
+  # Résumé weights compared in the report (does not change your ranking).
+  resume_weights: [0.4, 0.5, 0.6, 0.7, 0.8]
+  # margin_sd is recommended from the model's misses over this many recent weeks.
+  margin_sd_recent_weeks: 2
