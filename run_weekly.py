@@ -1,7 +1,8 @@
 """Run the weekly ranking pipeline.
 
     python run_weekly.py                       # every phase built so far, through yesterday
-    python run_weekly.py --through 2026-12-13  # stop at a given date (e.g. last Sunday)
+    python run_weekly.py --through sunday      # games through the most recent Sunday (weekly use)
+    python run_weekly.py --through 2026-12-13  # stop at a given date
     python run_weekly.py --skip ingest         # rerun later phases on data already downloaded
     python run_weekly.py --only clean          # run one phase
 
@@ -11,7 +12,8 @@ All six phases are built. The page is written to docs/index.html.
 from __future__ import annotations
 
 import argparse
-from datetime import date
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
 
 from cbb.clean import run_clean
 from cbb.config import load_config
@@ -21,12 +23,21 @@ from cbb.ingest import run_ingest
 from cbb.models import run_models
 from cbb.output import run_output
 
+def parse_through(value: str) -> date:
+    """A YYYY-MM-DD date, or 'sunday' for the most recent Sunday before today (US Eastern)."""
+    if value.lower() == "sunday":
+        today = datetime.now(ZoneInfo("America/New_York")).date()
+        return today - timedelta(days=(today.weekday() + 1) % 7 or 7)
+    return date.fromisoformat(value)
+
+
 PHASES = ["ingest", "clean", "features", "models", "evaluate", "output"]
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--through", type=date.fromisoformat, help="last game date to include (YYYY-MM-DD)")
+    parser.add_argument("--through", type=parse_through,
+                        help="last game date to include: YYYY-MM-DD, or 'sunday' for the most recent Sunday")
     parser.add_argument("--config", help="path to config.yaml")
     parser.add_argument("--only", choices=PHASES, help="run a single phase")
     parser.add_argument("--skip", choices=PHASES, action="append", default=[], help="skip a phase (repeatable)")

@@ -27,6 +27,7 @@ python3 -m venv .venv
 
 ```bash
 .venv/bin/python run_weekly.py                       # through yesterday
+.venv/bin/python run_weekly.py --through sunday      # through the most recent Sunday
 .venv/bin/python run_weekly.py --through 2026-12-13  # through a chosen date
 .venv/bin/python run_weekly.py --skip ingest         # rerun later phases without downloading
 .venv/bin/python -m pytest                           # tests
@@ -160,7 +161,9 @@ Notes:
   page, then publishes `docs/` to GitHub Pages.
 - **Thursday:** downloads games only, to spread out requests to ESPN and keep the
   download cache alive (GitHub deletes caches unused for 7 days).
-- **Any time:** Actions tab → "Weekly Top 25" → "Run workflow".
+- **Any time:** Actions tab → "Weekly Top 25" → "Run workflow". Every full run counts
+  games through the most recent Sunday, so a mid-week manual run republishes last
+  Sunday's week instead of creating a new one.
 
 The raw ESPN downloads live in a GitHub Actions cache, not in git. If the cache is ever
 lost, the next run re-downloads the season (slower, but automatic).

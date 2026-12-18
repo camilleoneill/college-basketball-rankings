@@ -61,7 +61,7 @@ jobs:
 
       - name: Full weekly run
         if: env.DOWNLOAD_ONLY != 'true'
-        run: python run_weekly.py
+        run: python run_weekly.py --through sunday
 
       - name: Save ESPN download cache
         if: always()
@@ -79,7 +79,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nothing new to commit."
           else
-            git commit -m "Top 25: games through $(date -u -d yesterday +%F)"
+            git commit -m "Top 25: games through $(date -u -d "last sunday" +%F)"
             git push
           fi
 
