@@ -11,15 +11,15 @@
       "conference": "Big Ten",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
       "record": "11-1",
-      "score": 2.634,
-      "wab": 2.26,
+      "score": 2.631,
+      "wab": 2.23,
       "resume_rank": 5,
       "adj_em": 47.8,
       "adj_o": 140.1,
       "adj_d": 92.2,
       "adj_tempo": 76.5,
       "power_rank": 1,
-      "sos_rank": 29,
+      "sos_rank": 30,
       "quadrants": [
         [
           4,
@@ -44,7 +44,7 @@
         "W 91-77 at #34 Minnesota"
       ],
       "worst_losses": [
-        "L 78-84 at #11 Texas Tech"
+        "L 78-84 at #12 Texas Tech"
       ],
       "factors": {
         "adj_efg": 100,
@@ -66,15 +66,15 @@
       "conference": "Big 12",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
       "record": "12-1",
-      "score": 2.348,
-      "wab": 2.42,
+      "score": 2.36,
+      "wab": 2.44,
       "resume_rank": 3,
-      "adj_em": 36.1,
-      "adj_o": 123.3,
-      "adj_d": 87.2,
+      "adj_em": 36.3,
+      "adj_o": 123.4,
+      "adj_d": 87.1,
       "adj_tempo": 67.0,
       "power_rank": 2,
-      "sos_rank": 18,
+      "sos_rank": 17,
       "quadrants": [
         [
           3,
@@ -96,10 +96,10 @@
       "best_wins": [
         "W 92-83 vs #6 Kansas (N)",
         "W 86-76 vs #23 Florida (N)",
-        "W 84-78 vs #37 Alabama (N)"
+        "W 84-78 vs #36 Alabama (N)"
       ],
       "worst_losses": [
-        "L 63-76 vs #15 LSU (N)"
+        "L 63-76 vs #7 LSU (N)"
       ],
       "factors": {
         "adj_efg": 85,
@@ -114,6 +114,59 @@
     },
     {
       "rank": 3,
+      "prev_rank": 6,
+      "team_id": "99",
+      "name": "LSU",
+      "nickname": "Tigers",
+      "conference": "SEC",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+      "record": "11-0",
+      "score": 2.244,
+      "wab": 2.48,
+      "resume_rank": 2,
+      "adj_em": 31.7,
+      "adj_o": 125.2,
+      "adj_d": 93.5,
+      "adj_tempo": 71.7,
+      "power_rank": 7,
+      "sos_rank": 40,
+      "quadrants": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "best_wins": [
+        "W 76-63 vs #2 Houston (N)",
+        "W 81-80 at #25 Gonzaga",
+        "W 95-86 vs #54 SMU (N)"
+      ],
+      "worst_losses": [],
+      "factors": {
+        "adj_efg": 99,
+        "adj_tov_pct": 81,
+        "adj_orb_pct": 80,
+        "adj_ftr": 93,
+        "adj_opp_efg": 96,
+        "adj_opp_tov_pct": 84,
+        "adj_opp_orb_pct": 65,
+        "adj_opp_ftr": 63
+      }
+    },
+    {
+      "rank": 4,
       "prev_rank": 2,
       "team_id": "238",
       "name": "Vanderbilt",
@@ -121,11 +174,11 @@
       "conference": "SEC",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
       "record": "12-0",
-      "score": 2.243,
-      "wab": 1.97,
+      "score": 2.242,
+      "wab": 1.94,
       "resume_rank": 8,
       "adj_em": 35.9,
-      "adj_o": 125.1,
+      "adj_o": 125.2,
       "adj_d": 89.3,
       "adj_tempo": 70.2,
       "power_rank": 3,
@@ -166,7 +219,7 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 5,
       "prev_rank": 7,
       "team_id": "84",
       "name": "Indiana",
@@ -174,15 +227,15 @@
       "conference": "Big Ten",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
       "record": "13-0",
-      "score": 2.204,
-      "wab": 2.52,
+      "score": 2.2,
+      "wab": 2.48,
       "resume_rank": 1,
       "adj_em": 30.1,
       "adj_o": 125.1,
       "adj_d": 95.0,
       "adj_tempo": 69.1,
-      "power_rank": 10,
-      "sos_rank": 49,
+      "power_rank": 11,
+      "sos_rank": 50,
       "quadrants": [
         [
           3,
@@ -219,59 +272,6 @@
       }
     },
     {
-      "rank": 5,
-      "prev_rank": 6,
-      "team_id": "99",
-      "name": "LSU",
-      "nickname": "Tigers",
-      "conference": "SEC",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
-      "record": "12-0",
-      "score": 2.174,
-      "wab": 2.49,
-      "resume_rank": 2,
-      "adj_em": 29.2,
-      "adj_o": 123.7,
-      "adj_d": 94.5,
-      "adj_tempo": 71.5,
-      "power_rank": 15,
-      "sos_rank": 54,
-      "quadrants": [
-        [
-          2,
-          0
-        ],
-        [
-          3,
-          0
-        ],
-        [
-          1,
-          0
-        ],
-        [
-          6,
-          0
-        ]
-      ],
-      "best_wins": [
-        "W 76-63 vs #2 Houston (N)",
-        "W 81-80 at #25 Gonzaga",
-        "W 95-86 vs #55 SMU (N)"
-      ],
-      "worst_losses": [],
-      "factors": {
-        "adj_efg": 98,
-        "adj_tov_pct": 75,
-        "adj_orb_pct": 76,
-        "adj_ftr": 93,
-        "adj_opp_efg": 95,
-        "adj_opp_tov_pct": 84,
-        "adj_opp_orb_pct": 62,
-        "adj_opp_ftr": 61
-      }
-    },
-    {
       "rank": 6,
       "prev_rank": 4,
       "team_id": "251",
@@ -280,15 +280,15 @@
       "conference": "SEC",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
       "record": "12-0",
-      "score": 2.114,
-      "wab": 2.26,
+      "score": 2.112,
+      "wab": 2.24,
       "resume_rank": 4,
       "adj_em": 28.8,
       "adj_o": 120.7,
       "adj_d": 91.9,
       "adj_tempo": 71.1,
       "power_rank": 18,
-      "sos_rank": 137,
+      "sos_rank": 136,
       "quadrants": [
         [
           3,
@@ -308,7 +308,7 @@
         ]
       ],
       "best_wins": [
-        "W 85-80 vs #7 Miami (N)",
+        "W 85-80 vs #8 Miami (N)",
         "W 77-64 at #42 Louisville",
         "W 75-72 vs #32 Baylor (N)"
       ],
@@ -333,14 +333,14 @@
       "conference": "Big 12",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
       "record": "10-2",
-      "score": 2.093,
-      "wab": 2.01,
+      "score": 2.088,
+      "wab": 1.97,
       "resume_rank": 7,
       "adj_em": 30.0,
       "adj_o": 125.2,
-      "adj_d": 95.1,
+      "adj_d": 95.2,
       "adj_tempo": 72.6,
-      "power_rank": 12,
+      "power_rank": 13,
       "sos_rank": 3,
       "quadrants": [
         [
@@ -362,7 +362,7 @@
       ],
       "best_wins": [
         "W 80-69 at #26 Auburn",
-        "W 84-73 vs #16 Ole Miss (N)",
+        "W 84-73 vs #17 Ole Miss (N)",
         "W 85-79 vs #20 UConn"
       ],
       "worst_losses": [
@@ -389,14 +389,14 @@
       "conference": "Big Ten",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
       "record": "12-1",
-      "score": 2.075,
-      "wab": 2.06,
+      "score": 2.071,
+      "wab": 2.03,
       "resume_rank": 6,
       "adj_em": 29.0,
       "adj_o": 118.3,
       "adj_d": 89.3,
       "adj_tempo": 72.6,
-      "power_rank": 17,
+      "power_rank": 16,
       "sos_rank": 78,
       "quadrants": [
         [
@@ -417,9 +417,9 @@
         ]
       ],
       "best_wins": [
-        "W 69-63 vs #11 Texas Tech (N)",
+        "W 69-63 vs #12 Texas Tech (N)",
         "W 77-65 at #69 California",
-        "W 81-75 at #79 Oregon"
+        "W 81-75 at #78 Oregon"
       ],
       "worst_losses": [
         "L 74-78 vs #4 Utah State (N)"
@@ -444,8 +444,8 @@
       "conference": "Big 12",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
       "record": "10-2",
-      "score": 2.055,
-      "wab": 1.56,
+      "score": 2.052,
+      "wab": 1.53,
       "resume_rank": 12,
       "adj_em": 32.2,
       "adj_o": 122.8,
@@ -472,7 +472,7 @@
         ]
       ],
       "best_wins": [
-        "W 86-82 vs #9 West Virginia (N)",
+        "W 86-82 vs #10 West Virginia (N)",
         "W 89-69 vs #38 Kentucky (N)",
         "W 90-82 vs #40 Ohio State (N)"
       ],
@@ -501,14 +501,14 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
       "record": "11-1",
       "score": 2.032,
-      "wab": 1.25,
-      "resume_rank": 16,
+      "wab": 1.23,
+      "resume_rank": 15,
       "adj_em": 33.9,
       "adj_o": 129.1,
       "adj_d": 95.2,
       "adj_tempo": 71.9,
       "power_rank": 4,
-      "sos_rank": 150,
+      "sos_rank": 149,
       "quadrants": [
         [
           2,
@@ -529,8 +529,8 @@
       ],
       "best_wins": [
         "W 95-82 at #22 BYU",
-        "W 78-74 vs #17 USC (N)",
-        "W 93-59 vs #55 SMU (N)"
+        "W 78-74 vs #16 USC (N)",
+        "W 93-59 vs #54 SMU (N)"
       ],
       "worst_losses": [
         "L 71-77 at #76 New Mexico"
@@ -556,9 +556,9 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
       "record": "11-1",
       "score": 2.012,
-      "wab": 1.2,
+      "wab": 1.18,
       "resume_rank": 17,
-      "adj_em": 33.5,
+      "adj_em": 33.6,
       "adj_o": 124.7,
       "adj_d": 91.1,
       "adj_tempo": 69.2,
@@ -583,7 +583,7 @@
         ]
       ],
       "best_wins": [
-        "W 84-75 vs #12 Arizona (N)",
+        "W 84-75 vs #13 Arizona (N)",
         "W 89-81 vs #25 Gonzaga (N)",
         "W 91-78 at #104 Washington"
       ],
@@ -610,14 +610,14 @@
       "conference": "ACC",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
       "record": "12-1",
-      "score": 1.999,
-      "wab": 1.64,
+      "score": 1.996,
+      "wab": 1.61,
       "resume_rank": 10,
       "adj_em": 29.5,
       "adj_o": 122.3,
       "adj_d": 92.8,
       "adj_tempo": 70.3,
-      "power_rank": 14,
+      "power_rank": 15,
       "sos_rank": 58,
       "quadrants": [
         [
@@ -638,9 +638,9 @@
         ]
       ],
       "best_wins": [
-        "W 60-54 vs #8 Marquette (N)",
+        "W 60-54 vs #9 Marquette (N)",
         "W 70-59 vs #20 UConn (N)",
-        "W 91-72 vs #52 Arkansas (N)"
+        "W 91-72 vs #51 Arkansas (N)"
       ],
       "worst_losses": [
         "L 73-76 vs #38 Kentucky"
@@ -665,14 +665,14 @@
       "conference": "Big Ten",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
       "record": "12-1",
-      "score": 1.907,
-      "wab": 1.17,
+      "score": 1.903,
+      "wab": 1.14,
       "resume_rank": 18,
       "adj_em": 29.9,
       "adj_o": 124.1,
       "adj_d": 94.2,
       "adj_tempo": 69.6,
-      "power_rank": 13,
+      "power_rank": 14,
       "sos_rank": 152,
       "quadrants": [
         [
@@ -713,61 +713,6 @@
     },
     {
       "rank": 14,
-      "prev_rank": 18,
-      "team_id": "145",
-      "name": "Ole Miss",
-      "nickname": "Rebels",
-      "conference": "SEC",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-      "record": "11-1",
-      "score": 1.907,
-      "wab": 1.27,
-      "resume_rank": 14,
-      "adj_em": 29.1,
-      "adj_o": 118.0,
-      "adj_d": 88.9,
-      "adj_tempo": 69.4,
-      "power_rank": 16,
-      "sos_rank": 134,
-      "quadrants": [
-        [
-          3,
-          1
-        ],
-        [
-          0,
-          0
-        ],
-        [
-          3,
-          0
-        ],
-        [
-          5,
-          0
-        ]
-      ],
-      "best_wins": [
-        "W 73-63 vs #22 BYU (N)",
-        "W 72-66 at #51 Virginia Tech",
-        "W 84-66 vs #50 NC State (N)"
-      ],
-      "worst_losses": [
-        "L 73-84 vs #12 Arizona (N)"
-      ],
-      "factors": {
-        "adj_efg": 82,
-        "adj_tov_pct": 99,
-        "adj_orb_pct": 63,
-        "adj_ftr": 12,
-        "adj_opp_efg": 87,
-        "adj_opp_tov_pct": 99,
-        "adj_opp_orb_pct": 72,
-        "adj_opp_ftr": 28
-      }
-    },
-    {
-      "rank": 15,
       "prev_rank": 13,
       "team_id": "57",
       "name": "Florida",
@@ -775,8 +720,8 @@
       "conference": "SEC",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
       "record": "10-2",
-      "score": 1.904,
-      "wab": 1.62,
+      "score": 1.9,
+      "wab": 1.58,
       "resume_rank": 11,
       "adj_em": 26.3,
       "adj_o": 125.7,
@@ -803,8 +748,8 @@
         ]
       ],
       "best_wins": [
-        "W 77-67 vs #7 Miami (N)",
-        "W 85-72 vs #9 West Virginia (N)",
+        "W 77-67 vs #8 Miami (N)",
+        "W 85-72 vs #10 West Virginia (N)",
         "W 81-72 at #67 Florida St"
       ],
       "worst_losses": [
@@ -812,7 +757,7 @@
         "L 76-86 vs #2 Houston (N)"
       ],
       "factors": {
-        "adj_efg": 99,
+        "adj_efg": 98,
         "adj_tov_pct": 33,
         "adj_orb_pct": 99,
         "adj_ftr": 92,
@@ -820,6 +765,61 @@
         "adj_opp_tov_pct": 16,
         "adj_opp_orb_pct": 100,
         "adj_opp_ftr": 82
+      }
+    },
+    {
+      "rank": 15,
+      "prev_rank": 18,
+      "team_id": "145",
+      "name": "Ole Miss",
+      "nickname": "Rebels",
+      "conference": "SEC",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+      "record": "11-1",
+      "score": 1.898,
+      "wab": 1.24,
+      "resume_rank": 14,
+      "adj_em": 28.9,
+      "adj_o": 117.9,
+      "adj_d": 89.0,
+      "adj_tempo": 69.3,
+      "power_rank": 17,
+      "sos_rank": 141,
+      "quadrants": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "best_wins": [
+        "W 73-63 vs #22 BYU (N)",
+        "W 72-66 at #52 Virginia Tech",
+        "W 84-66 vs #50 NC State (N)"
+      ],
+      "worst_losses": [
+        "L 73-84 vs #13 Arizona (N)"
+      ],
+      "factors": {
+        "adj_efg": 82,
+        "adj_tov_pct": 99,
+        "adj_orb_pct": 63,
+        "adj_ftr": 12,
+        "adj_opp_efg": 87,
+        "adj_opp_tov_pct": 99,
+        "adj_opp_orb_pct": 71,
+        "adj_opp_ftr": 28
       }
     },
     {
@@ -831,15 +831,15 @@
       "conference": "Big 12",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
       "record": "11-2",
-      "score": 1.87,
-      "wab": 0.95,
+      "score": 1.867,
+      "wab": 0.91,
       "resume_rank": 21,
       "adj_em": 30.4,
       "adj_o": 123.6,
       "adj_d": 93.2,
       "adj_tempo": 65.6,
-      "power_rank": 9,
-      "sos_rank": 51,
+      "power_rank": 10,
+      "sos_rank": 52,
       "quadrants": [
         [
           3,
@@ -869,7 +869,7 @@
       ],
       "factors": {
         "adj_efg": 88,
-        "adj_tov_pct": 92,
+        "adj_tov_pct": 93,
         "adj_orb_pct": 95,
         "adj_ftr": 67,
         "adj_opp_efg": 82,
@@ -887,15 +887,15 @@
       "conference": "ACC",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
       "record": "10-2",
-      "score": 1.832,
-      "wab": 0.97,
+      "score": 1.83,
+      "wab": 0.95,
       "resume_rank": 20,
       "adj_em": 28.8,
       "adj_o": 117.3,
       "adj_d": 88.6,
       "adj_tempo": 72.2,
       "power_rank": 19,
-      "sos_rank": 45,
+      "sos_rank": 46,
       "quadrants": [
         [
           2,
@@ -929,7 +929,7 @@
         "adj_orb_pct": 98,
         "adj_ftr": 98,
         "adj_opp_efg": 99,
-        "adj_opp_tov_pct": 68,
+        "adj_opp_tov_pct": 69,
         "adj_opp_orb_pct": 95,
         "adj_opp_ftr": 72
       }
@@ -943,8 +943,8 @@
       "conference": "Big Ten",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
       "record": "11-1",
-      "score": 1.806,
-      "wab": 1.67,
+      "score": 1.805,
+      "wab": 1.64,
       "resume_rank": 9,
       "adj_em": 22.3,
       "adj_o": 118.6,
@@ -973,13 +973,13 @@
       "best_wins": [
         "W 79-73 vs #19 Duke (N)",
         "W 76-74 vs #25 Gonzaga (N)",
-        "W 70-67 vs #52 Arkansas (N)"
+        "W 70-67 vs #51 Arkansas (N)"
       ],
       "worst_losses": [
         "L 46-61 at #41 Tennessee"
       ],
       "factors": {
-        "adj_efg": 92,
+        "adj_efg": 93,
         "adj_tov_pct": 31,
         "adj_orb_pct": 95,
         "adj_ftr": 99,
@@ -999,13 +999,13 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
       "record": "9-2",
       "score": 1.789,
-      "wab": 0.61,
+      "wab": 0.59,
       "resume_rank": 25,
-      "adj_em": 30.0,
+      "adj_em": 30.1,
       "adj_o": 112.4,
       "adj_d": 82.4,
-      "adj_tempo": 67.0,
-      "power_rank": 11,
+      "adj_tempo": 67.1,
+      "power_rank": 12,
       "sos_rank": 60,
       "quadrants": [
         [
@@ -1027,12 +1027,12 @@
       ],
       "best_wins": [
         "W 84-78 vs #1 Illinois",
-        "W 78-75 vs #29 San Diego St (N)",
-        "W 62-59 vs #79 Oregon (N)"
+        "W 78-75 vs #28 San Diego St (N)",
+        "W 62-59 vs #78 Oregon (N)"
       ],
       "worst_losses": [
         "L 64-72 vs #42 Louisville (N)",
-        "L 63-69 vs #17 USC (N)"
+        "L 63-69 vs #16 USC (N)"
       ],
       "factors": {
         "adj_efg": 57,
@@ -1047,61 +1047,6 @@
     },
     {
       "rank": 20,
-      "prev_rank": 16,
-      "team_id": "245",
-      "name": "Texas A&M",
-      "nickname": "Aggies",
-      "conference": "SEC",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
-      "record": "11-1",
-      "score": 1.73,
-      "wab": 1.25,
-      "resume_rank": 15,
-      "adj_em": 22.8,
-      "adj_o": 118.4,
-      "adj_d": 95.5,
-      "adj_tempo": 77.2,
-      "power_rank": 28,
-      "sos_rank": 197,
-      "quadrants": [
-        [
-          3,
-          0
-        ],
-        [
-          1,
-          1
-        ],
-        [
-          1,
-          0
-        ],
-        [
-          6,
-          0
-        ]
-      ],
-      "best_wins": [
-        "W 78-76 vs #8 Marquette (N)",
-        "W 97-92 at #36 TCU",
-        "W 88-69 vs #24 Oklahoma St"
-      ],
-      "worst_losses": [
-        "L 83-88 vs #60 Xavier (N)"
-      ],
-      "factors": {
-        "adj_efg": 93,
-        "adj_tov_pct": 85,
-        "adj_orb_pct": 62,
-        "adj_ftr": 89,
-        "adj_opp_efg": 85,
-        "adj_opp_tov_pct": 98,
-        "adj_opp_orb_pct": 48,
-        "adj_opp_ftr": 25
-      }
-    },
-    {
-      "rank": 21,
       "prev_rank": 23,
       "team_id": "2599",
       "name": "St. John's",
@@ -1109,10 +1054,10 @@
       "conference": "Big East",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
       "record": "11-2",
-      "score": 1.728,
-      "wab": 0.69,
+      "score": 1.725,
+      "wab": 0.65,
       "resume_rank": 24,
-      "adj_em": 27.2,
+      "adj_em": 27.3,
       "adj_o": 120.1,
       "adj_d": 92.8,
       "adj_tempo": 72.5,
@@ -1137,23 +1082,78 @@
         ]
       ],
       "best_wins": [
-        "W 64-62 vs #12 Arizona",
+        "W 64-62 vs #13 Arizona",
         "W 80-75 vs #27 Iowa State (N)",
         "W 79-62 vs #31 Syracuse"
       ],
       "worst_losses": [
         "L 90-93 vs #42 Louisville (N)",
-        "L 83-90 vs #37 Alabama (N)"
+        "L 83-90 vs #36 Alabama (N)"
       ],
       "factors": {
         "adj_efg": 87,
         "adj_tov_pct": 91,
         "adj_orb_pct": 75,
         "adj_ftr": 64,
-        "adj_opp_efg": 87,
+        "adj_opp_efg": 86,
         "adj_opp_tov_pct": 95,
-        "adj_opp_orb_pct": 89,
+        "adj_opp_orb_pct": 90,
         "adj_opp_ftr": 87
+      }
+    },
+    {
+      "rank": 21,
+      "prev_rank": 16,
+      "team_id": "245",
+      "name": "Texas A&M",
+      "nickname": "Aggies",
+      "conference": "SEC",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
+      "record": "11-1",
+      "score": 1.719,
+      "wab": 1.21,
+      "resume_rank": 16,
+      "adj_em": 22.6,
+      "adj_o": 118.2,
+      "adj_d": 95.6,
+      "adj_tempo": 77.2,
+      "power_rank": 29,
+      "sos_rank": 200,
+      "quadrants": [
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "best_wins": [
+        "W 78-76 vs #9 Marquette (N)",
+        "W 97-92 at #37 TCU",
+        "W 88-69 vs #24 Oklahoma St"
+      ],
+      "worst_losses": [
+        "L 83-88 vs #61 Xavier (N)"
+      ],
+      "factors": {
+        "adj_efg": 92,
+        "adj_tov_pct": 84,
+        "adj_orb_pct": 61,
+        "adj_ftr": 89,
+        "adj_opp_efg": 85,
+        "adj_opp_tov_pct": 98,
+        "adj_opp_orb_pct": 48,
+        "adj_opp_ftr": 25
       }
     },
     {
@@ -1165,15 +1165,15 @@
       "conference": "ACC",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
       "record": "12-1",
-      "score": 1.641,
-      "wab": 1.43,
+      "score": 1.637,
+      "wab": 1.4,
       "resume_rank": 13,
       "adj_em": 18.1,
-      "adj_o": 114.6,
-      "adj_d": 96.4,
+      "adj_o": 114.5,
+      "adj_d": 96.5,
       "adj_tempo": 70.9,
       "power_rank": 44,
-      "sos_rank": 87,
+      "sos_rank": 88,
       "quadrants": [
         [
           1,
@@ -1194,11 +1194,11 @@
       ],
       "best_wins": [
         "W 74-61 at #47 Missouri",
-        "W 76-64 at #83 Butler",
+        "W 76-64 at #82 Butler",
         "W 71-64 vs #56 DePaul (N)"
       ],
       "worst_losses": [
-        "L 59-93 vs #9 West Virginia (N)"
+        "L 59-93 vs #10 West Virginia (N)"
       ],
       "factors": {
         "adj_efg": 89,
@@ -1220,14 +1220,14 @@
       "conference": "ACC",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
       "record": "10-3",
-      "score": 1.597,
-      "wab": -0.46,
+      "score": 1.593,
+      "wab": -0.49,
       "resume_rank": 46,
       "adj_em": 31.5,
       "adj_o": 119.9,
       "adj_d": 88.4,
       "adj_tempo": 71.2,
-      "power_rank": 7,
+      "power_rank": 8,
       "sos_rank": 154,
       "quadrants": [
         [
@@ -1248,12 +1248,12 @@
         ]
       ],
       "best_wins": [
-        "W 87-81 vs #37 Alabama (N)",
-        "W 97-70 vs #54 Michigan (N)",
-        "W 101-68 vs #37 Alabama"
+        "W 87-81 vs #36 Alabama (N)",
+        "W 97-70 vs #55 Michigan (N)",
+        "W 101-68 vs #36 Alabama"
       ],
       "worst_losses": [
-        "L 71-84 vs #36 TCU (N)",
+        "L 71-84 vs #37 TCU (N)",
         "L 67-77 vs #23 Florida (N)",
         "L 80-85 vs #18 Texas (N)"
       ],
@@ -1277,8 +1277,8 @@
       "conference": "Big East",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
       "record": "8-4",
-      "score": 1.594,
-      "wab": -0.01,
+      "score": 1.591,
+      "wab": -0.04,
       "resume_rank": 35,
       "adj_em": 27.9,
       "adj_o": 121.1,
@@ -1306,13 +1306,13 @@
       ],
       "best_wins": [
         "W 84-77 vs #6 Kansas",
-        "W 85-77 vs #54 Michigan (N)",
+        "W 85-77 vs #55 Michigan (N)",
         "W 84-68 vs #40 Ohio State"
       ],
       "worst_losses": [
         "L 63-77 vs #19 Duke (N)",
-        "L 59-70 vs #14 Virginia (N)",
-        "L 79-85 at #12 Arizona"
+        "L 59-70 vs #15 Virginia (N)",
+        "L 79-85 at #13 Arizona"
       ],
       "factors": {
         "adj_efg": 78,
@@ -1334,15 +1334,15 @@
       "conference": "Pac-12",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
       "record": "9-2",
-      "score": 1.552,
-      "wab": 0.43,
+      "score": 1.55,
+      "wab": 0.41,
       "resume_rank": 28,
-      "adj_em": 22.8,
+      "adj_em": 22.9,
       "adj_o": 119.0,
-      "adj_d": 96.1,
+      "adj_d": 96.2,
       "adj_tempo": 69.8,
-      "power_rank": 29,
-      "sos_rank": 28,
+      "power_rank": 28,
+      "sos_rank": 29,
       "quadrants": [
         [
           1,
@@ -1368,11 +1368,11 @@
       ],
       "worst_losses": [
         "L 68-81 vs #27 Iowa State (N)",
-        "L 75-78 vs #11 Texas Tech (N)"
+        "L 75-78 vs #12 Texas Tech (N)"
       ],
       "factors": {
         "adj_efg": 89,
-        "adj_tov_pct": 79,
+        "adj_tov_pct": 78,
         "adj_orb_pct": 87,
         "adj_ftr": 86,
         "adj_opp_efg": 96,
@@ -1390,15 +1390,15 @@
       "conference": "Big 12",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
       "record": "10-3",
-      "score": 1.517,
-      "wab": -0.25,
+      "score": 1.513,
+      "wab": -0.28,
       "resume_rank": 40,
       "adj_em": 27.0,
       "adj_o": 121.6,
       "adj_d": 94.7,
       "adj_tempo": 72.6,
       "power_rank": 22,
-      "sos_rank": 40,
+      "sos_rank": 41,
       "quadrants": [
         [
           1,
@@ -1423,9 +1423,9 @@
         "W 83-77 vs #104 Washington (N)"
       ],
       "worst_losses": [
-        "L 69-70 vs #29 San Diego St (N)",
+        "L 69-70 vs #28 San Diego St (N)",
         "L 82-95 vs #4 Utah State",
-        "L 63-73 vs #16 Ole Miss (N)"
+        "L 63-73 vs #17 Ole Miss (N)"
       ],
       "factors": {
         "adj_efg": 92,
@@ -1447,9 +1447,9 @@
       "conference": "Big 12",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
       "record": "11-1",
-      "score": 1.512,
-      "wab": 0.48,
-      "resume_rank": 26,
+      "score": 1.511,
+      "wab": 0.45,
+      "resume_rank": 27,
       "adj_em": 21.0,
       "adj_o": 116.1,
       "adj_d": 95.1,
@@ -1484,8 +1484,8 @@
       ],
       "factors": {
         "adj_efg": 88,
-        "adj_tov_pct": 70,
-        "adj_orb_pct": 79,
+        "adj_tov_pct": 69,
+        "adj_orb_pct": 78,
         "adj_ftr": 15,
         "adj_opp_efg": 94,
         "adj_opp_tov_pct": 95,
@@ -1502,15 +1502,15 @@
       "conference": "Big East",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2550.png",
       "record": "12-1",
-      "score": 1.512,
-      "wab": 1.07,
+      "score": 1.51,
+      "wab": 1.04,
       "resume_rank": 19,
       "adj_em": 16.4,
-      "adj_o": 107.0,
+      "adj_o": 107.1,
       "adj_d": 90.7,
       "adj_tempo": 66.9,
       "power_rank": 57,
-      "sos_rank": 165,
+      "sos_rank": 164,
       "quadrants": [
         [
           2,
@@ -1530,12 +1530,12 @@
         ]
       ],
       "best_wins": [
-        "W 67-64 at #59 Rutgers",
+        "W 67-64 at #58 Rutgers",
         "W 87-81 vs #50 NC State (N)",
         "W 69-66 at #102 Georgetown"
       ],
       "worst_losses": [
-        "L 76-82 at #37 Alabama"
+        "L 76-82 at #36 Alabama"
       ],
       "factors": {
         "adj_efg": 47,
@@ -1557,15 +1557,15 @@
       "conference": "Big 12",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png",
       "record": "10-2",
-      "score": 1.462,
-      "wab": 0.32,
+      "score": 1.45,
+      "wab": 0.29,
       "resume_rank": 29,
-      "adj_em": 20.4,
-      "adj_o": 119.5,
-      "adj_d": 99.1,
+      "adj_em": 20.1,
+      "adj_o": 119.3,
+      "adj_d": 99.2,
       "adj_tempo": 69.5,
-      "power_rank": 36,
-      "sos_rank": 140,
+      "power_rank": 37,
+      "sos_rank": 148,
       "quadrants": [
         [
           3,
@@ -1585,22 +1585,22 @@
         ]
       ],
       "best_wins": [
-        "W 84-71 vs #7 Miami (N)",
+        "W 84-71 vs #8 Miami (N)",
         "W 76-73 at #49 Notre Dame",
         "W 88-69 vs #32 Baylor (N)"
       ],
       "worst_losses": [
-        "L 92-97 vs #28 Texas A&M",
+        "L 92-97 vs #29 Texas A&M",
         "L 87-95 vs #43 Creighton (N)"
       ],
       "factors": {
-        "adj_efg": 78,
+        "adj_efg": 76,
         "adj_tov_pct": 88,
-        "adj_orb_pct": 78,
+        "adj_orb_pct": 77,
         "adj_ftr": 98,
         "adj_opp_efg": 56,
         "adj_opp_tov_pct": 93,
-        "adj_opp_orb_pct": 43,
+        "adj_opp_orb_pct": 44,
         "adj_opp_ftr": 87
       }
     },
@@ -1614,7 +1614,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
       "record": "13-0",
       "score": 1.45,
-      "wab": 0.91,
+      "wab": 0.9,
       "resume_rank": 22,
       "adj_em": 15.3,
       "adj_o": 120.1,
@@ -1641,18 +1641,18 @@
         ]
       ],
       "best_wins": [
-        "W 82-71 vs #79 Oregon (N)",
+        "W 82-71 vs #78 Oregon (N)",
         "W 69-66 vs #93 Tulsa (N)",
-        "W 83-81 vs #61 Arizona St"
+        "W 83-81 vs #60 Arizona St"
       ],
       "worst_losses": [],
       "factors": {
         "adj_efg": 91,
-        "adj_tov_pct": 74,
-        "adj_orb_pct": 61,
+        "adj_tov_pct": 75,
+        "adj_orb_pct": 62,
         "adj_ftr": 97,
         "adj_opp_efg": 78,
-        "adj_opp_tov_pct": 15,
+        "adj_opp_tov_pct": 14,
         "adj_opp_orb_pct": 47,
         "adj_opp_ftr": 90
       }
@@ -1667,11 +1667,14 @@
     {
       "name": "High Point",
       "prev_rank": 25,
-      "rank": 40
+      "rank": 37
     }
   ],
   "home_edge_points": 3.8,
   "resume_weight": 0.6,
   "benchmark_rank": 25,
-  "games_through": "2026-12-20"
+  "games_through": "2026-12-20",
+  "record_notes": [
+    "LSU's record leaves out its Nov 18 win vs. UL Monroe (LSU win vacated)."
+  ]
 }
