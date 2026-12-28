@@ -43,8 +43,10 @@ def game_resume(features: pd.DataFrame, ratings: pd.DataFrame, eff: Fit, tempo: 
     bench_em = float(by_team.sort_values("power_rank")["adj_em"].iloc[benchmark_rank - 1])
     bench = benchmark_terms(bench_em)
 
-    g = features[["game_id", "game_date", "team_id", "team_name", "opponent_id", "opponent_name",
-                  "opp_is_d1", "location", "conference_game", "points", "opp_points", "win", "margin"]].copy()
+    # A vacated win is not an accomplishment, so it earns no résumé credit.
+    g = features[features["counts_in_record"]]
+    g = g[["game_id", "game_date", "team_id", "team_name", "opponent_id", "opponent_name",
+           "opp_is_d1", "location", "conference_game", "points", "opp_points", "win", "margin"]].copy()
     g["opp_rank"] = g["opponent_id"].map(by_team["power_rank"])
     g["opp_adj_em"] = g["opponent_id"].map(by_team["adj_em"])
     g["quadrant"] = [quadrant(r, loc) for r, loc in zip(g["opp_rank"], g["location"])]

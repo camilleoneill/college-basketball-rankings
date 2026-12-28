@@ -88,6 +88,7 @@ def build_team_games(games: pd.DataFrame, box: pd.DataFrame, teams: pd.DataFrame
 
     tg["win"] = tg["points"] > tg["opp_points"]
     tg["margin"] = tg["points"] - tg["opp_points"]
+    tg["counts_in_record"] = True  # the verify phase clears this for vacated games
 
     stats = box[["game_id", "team_id"] + BOX_STATS]
     tg = tg.merge(stats, on=["game_id", "team_id"], how="left")

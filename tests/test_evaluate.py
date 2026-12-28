@@ -36,7 +36,7 @@ def make_season(weeks=5, change_after=None):
             row = {"game_id": str(gid), "game_date": d, "team_id": team, "team_name": team, "conference": "X",
                    "opponent_id": opp, "opponent_name": opp, "opp_is_d1": True, "location": loc,
                    "conference_game": False, "points": pts, "opp_points": opp_pts, "win": pts > opp_pts,
-                   "margin": pts - opp_pts, "minutes": 40, "has_box": True,
+                   "margin": pts - opp_pts, "minutes": 40, "has_box": True, "counts_in_record": True,
                    # 70 possessions each: 50 FGA, 0 OREB, 15 TOV, ~10.5 FTA
                    "fga": 50, "oreb": 0, "tov": 15, "fta": 10.5, "fgm": 25, "fg3m": 5, "fg3a": 15, "ftm": 7,
                    "dreb": 30, "opp_fga": 50, "opp_oreb": 0, "opp_tov": 15, "opp_fta": 10.5, "opp_fgm": 25,

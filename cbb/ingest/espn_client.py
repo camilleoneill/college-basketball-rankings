@@ -4,6 +4,8 @@ Endpoints used:
   * teams       – every Division I team
   * conference  – a conference's name, by id (ids come from the scoreboards)
   * scoreboard  – every D-I game on a given date
+  * standings   – every team's current official record
+  * schedule    – one team's games, with its official record after each
   * summary     – one game's box score, header, venue and betting lines
 """
 from __future__ import annotations
@@ -18,6 +20,7 @@ from urllib3.util.retry import Retry
 
 BASE_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball"
 CORE_URL = "https://sports.core.api.espn.com/v2/sports/basketball/leagues/mens-college-basketball"
+STANDINGS_URL = "https://site.api.espn.com/apis/v2/sports/basketball/mens-college-basketball/standings"
 DIVISION_I_GROUP = 50
 
 # The summary endpoint also returns play-by-play, news, video, etc. (~450 KB a game).
@@ -50,9 +53,9 @@ class EspnClient:
                 time.sleep(wait)
             self._last_request = time.monotonic()
 
-    def _get(self, path: str, params: dict | None = None) -> dict:
+    def _get(self, path: str, params: dict | None = None, base: str = BASE_URL) -> dict:
         self._throttle()
-        resp = self.session.get(f"{BASE_URL}/{path}", params=params, timeout=self.timeout)
+        resp = self.session.get(f"{base}/{path}" if path else base, params=params, timeout=self.timeout)
         resp.raise_for_status()
         return resp.json()
 
@@ -74,6 +77,18 @@ class EspnClient:
             "scoreboard",
             {"dates": day.strftime("%Y%m%d"), "groups": DIVISION_I_GROUP, "limit": 1000},
         )
+
+    def standings(self, season: int) -> dict:
+        """Current official records of every Division I team."""
+        return self._get("", {"season": season, "group": DIVISION_I_GROUP, "level": 3}, base=STANDINGS_URL)
+
+    def team_schedule(self, team_id: str, season: int, through: date) -> dict:
+        """One team's games, with its official record after each."""
+        kinds = [2, 3] if through.year == season and through.month >= 3 else [2]  # 3 = postseason
+        events = []
+        for kind in kinds:
+            events += self._get(f"teams/{team_id}/schedule", {"season": season, "seasontype": kind}).get("events", [])
+        return {"events": events}
 
     def summary(self, game_id: str) -> dict:
         full = self._get("summary", {"event": game_id})

@@ -118,6 +118,7 @@
     </table>
   </div>
   <p class="dropped" id="dropped"></p>
+  <p class="dropped" id="recordnotes"></p>
 
   <section class="method">
     <div class="card"><h3>Résumé · __RESUME_PCT__%</h3>
@@ -214,6 +215,8 @@ function render(i) {
   });
   const dropped = w.dropped_out.map(d => `${esc(d.name)} (${d.prev_rank}${d.rank ? " → " + d.rank : ""})`);
   document.getElementById("dropped").innerHTML = dropped.length ? `<b>Dropped out:</b> ${dropped.join(", ")}` : "";
+  const notes = w.record_notes || [];
+  document.getElementById("recordnotes").innerHTML = notes.length ? `<b>Records:</b> ${notes.map(esc).join(" ")}` : "";
 }
 
 const sel = document.getElementById("week");

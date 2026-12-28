@@ -105,20 +105,22 @@ def _factor_totals(df: pd.DataFrame) -> dict:
 def team_season(features: pd.DataFrame) -> pd.DataFrame:
     """One row per team: record, raw efficiency, tempo and four factors.
 
-    Records use every game. Stats use only D-I opponents with a box score, so a
-    blowout of a non-D-I school doesn't inflate a team's numbers.
+    Records use every game that officially counts (a vacated win doesn't). Stats use
+    only D-I opponents with a box score, so a blowout of a non-D-I school doesn't
+    inflate a team's numbers.
     """
     rows = []
     for team_id, g in features.groupby("team_id"):
         stat_games = g[g["opp_is_d1"] & g["has_box"]]
-        d1 = g[g["opp_is_d1"]]
+        counted = g[g["counts_in_record"]]  # vacated games count for stats, not records
+        d1 = counted[counted["opp_is_d1"]]
         row = {
             "team_id": team_id,
             "team_name": g["team_name"].iloc[0],
             "conference": g["conference"].iloc[0],
-            "games": len(g),
-            "wins": int(g["win"].sum()),
-            "losses": int((~g["win"]).sum()),
+            "games": len(counted),
+            "wins": int(counted["win"].sum()),
+            "losses": int((~counted["win"]).sum()),
             "d1_wins": int(d1["win"].sum()),
             "d1_losses": int((~d1["win"]).sum()),
             "home_games": int((g["location"] == "H").sum()),

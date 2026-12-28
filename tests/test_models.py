@@ -30,7 +30,7 @@ def synthetic_features(noise=0.0, seed=0):
             eff = AVG + TRUE[team][0] + TRUE[opp][1] + HOME * sign + rng.normal(0, noise)
             rows.append({"game_id": str(gid), "game_date": date(2026, 12, 1), "team_id": team,
                          "team_name": team, "opponent_id": opp, "opponent_name": opp, "opp_is_d1": True,
-                         "has_box": True, "location": loc, "conference_game": False,
+                         "has_box": True, "counts_in_record": True, "location": loc, "conference_game": False,
                          "off_eff": eff, "tempo": PACE, "possessions": PACE, "recency_weight": 1.0,
                          "efg": 0.5 + TRUE[team][0] / 100, "tov_pct": 0.18, "orb_pct": 0.3, "ftr": 0.35})
     df = pd.DataFrame(rows)

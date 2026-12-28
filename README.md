@@ -11,6 +11,7 @@ four factors), and reruns the whole season every week.
 |---|---|---|---|
 | 1. Ingestion | `cbb/ingest/` | ✅ built | Pulls every D-I game from ESPN's free public feed |
 | 2. Cleaning | `cbb/clean/` | ✅ built | Finished games only, quality flags, one row per team per game |
+| Record check | `cbb/verify/` | ✅ built | Every team's record must match ESPN, or nothing is ranked or published |
 | 3. Features | `cbb/features/` | ✅ built | Possessions, tempo, efficiency, four factors (raw) |
 | 4. Models | `cbb/models/` | ✅ built | Power rating → résumé (WAB, quadrants) → blended rank |
 | 5. Evaluation | `cbb/evaluate/` | ✅ built | Walk-forward backtest vs. betting lines, settings search, ranking checks |
@@ -60,6 +61,7 @@ data/clean/<season>/
     team_games.parquet         one row per D-I team per game: location (H/A/N), result, margin,
                                the team's box score and the opponent's (opp_ columns)
     clean_report.json          what was dropped or flagged, and why
+    record_report.json         verified records, games left out (vacated wins) and any mismatch
 data/features/<season>/
     team_game_features.parquet every team-game plus possessions, tempo, offensive/defensive
                                efficiency (points per 100 possessions), four factors for

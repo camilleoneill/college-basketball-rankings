@@ -6,7 +6,7 @@
     python run_weekly.py --skip ingest         # rerun later phases on data already downloaded
     python run_weekly.py --only clean          # run one phase
 
-Phases: ingest → clean → features → models → evaluate → output.
+Phases: ingest → clean → verify → features → models → evaluate → output.
 All six phases are built. The page is written to docs/index.html.
 """
 from __future__ import annotations
@@ -22,6 +22,7 @@ from cbb.features import run_features
 from cbb.ingest import run_ingest
 from cbb.models import run_models
 from cbb.output import run_output
+from cbb.verify import RecordMismatch, run_verify
 
 def parse_through(value: str) -> date:
     """A YYYY-MM-DD date, or 'sunday' for the most recent Sunday before today (US Eastern)."""
@@ -31,7 +32,7 @@ def parse_through(value: str) -> date:
     return date.fromisoformat(value)
 
 
-PHASES = ["ingest", "clean", "features", "models", "evaluate", "output"]
+PHASES = ["ingest", "clean", "verify", "features", "models", "evaluate", "output"]
 
 
 def main() -> None:
@@ -52,6 +53,8 @@ def main() -> None:
             run_ingest(cfg, through=args.through)
         elif phase == "clean":
             run_clean(cfg)
+        elif phase == "verify":
+            run_verify(cfg)
         elif phase == "features":
             run_features(cfg)
         elif phase == "models":
@@ -63,4 +66,7 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except RecordMismatch as exc:
+        raise SystemExit(f"\n{exc}")  # non-zero exit: the weekly job stops before publishing

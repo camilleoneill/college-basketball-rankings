@@ -30,6 +30,7 @@ from cbb.output.snapshot import (
     snapshot_dir,
     week_payload,
 )
+from cbb.verify.records import check_rankings
 
 TOP25_COLUMNS = ["rank", "team_name", "conference", "wins", "losses", "resume_rank", "wab", "power_rank",
                  "adj_em", "q1_w", "q1_l", "best_wins", "worst_losses"]
@@ -39,6 +40,9 @@ def run_output(cfg: Config, log=print) -> dict:
     rankings = pd.read_parquet(cfg.models_dir / "rankings.parquet")
     info = json.loads((cfg.models_dir / "model_info.json").read_text())
     teams = pd.read_parquet(cfg.clean_dir / "teams.parquet")
+    record_file = cfg.clean_dir / "record_report.json"
+    records = json.loads(record_file.read_text()) if record_file.exists() else {}
+    check_rankings(rankings, records)  # never publish an unverified record
     as_of = date.fromisoformat(info["as_of"])
     folder = snapshot_dir(cfg.data_dir, cfg.season)
 
@@ -53,7 +57,7 @@ def run_output(cfg: Config, log=print) -> dict:
         prev = rebuilt.rankings
         log(f"No earlier snapshot: movement vs. a rebuilt ranking as of {prev_as_of}")
 
-    payload = week_payload(rankings, teams, info, as_of, prev, prev_as_of)
+    payload = week_payload(rankings, teams, info, as_of, prev, prev_as_of, excluded=records["excluded"])
     save_snapshot(rankings, folder, as_of)
     (folder / f"{as_of.isoformat()}.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False))
     top25 = rankings.head(25)[TOP25_COLUMNS]

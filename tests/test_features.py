@@ -16,7 +16,7 @@ def row(gid, team, opp, me, them, pts, opp_pts, loc, *, d1=True, has_box=True, m
     r = {"game_id": gid, "game_date": date(2026, 12, day), "team_id": team, "team_name": team,
          "conference": "X", "opponent_id": opp, "opp_is_d1": d1, "location": loc,
          "points": pts, "opp_points": opp_pts, "win": pts > opp_pts, "margin": pts - opp_pts,
-         "minutes": minutes, "has_box": has_box}
+         "minutes": minutes, "has_box": has_box, "counts_in_record": True}
     for s in STATS:
         r[s] = me[s] if has_box else pd.NA
         r[f"opp_{s}"] = them[s] if has_box else pd.NA

@@ -57,7 +57,8 @@ def percentiles(rankings: pd.DataFrame) -> pd.DataFrame:
 
 
 def week_payload(rankings: pd.DataFrame, teams: pd.DataFrame, info: dict, as_of: date,
-                 prev: pd.DataFrame | None, prev_as_of: date | None, show: int = 30) -> dict:
+                 prev: pd.DataFrame | None, prev_as_of: date | None, show: int = 30,
+                 excluded: list[dict] | None = None) -> dict:
     """Everything the web page needs for one week, as plain JSON-ready data."""
     r = rankings.merge(percentiles(rankings), on="team_id")
     meta = teams.set_index("team_id")
@@ -111,4 +112,9 @@ def week_payload(rankings: pd.DataFrame, teams: pd.DataFrame, info: dict, as_of:
         "resume_weight": info.get("settings", {}).get("resume_weight"),
         "benchmark_rank": info.get("settings", {}).get("resume_benchmark_rank"),
         "games_through": info.get("as_of"),
+        "record_notes": [
+            f"{meta.at[x['team_id'], 'location']}'s record leaves out its "
+            f"{date.fromisoformat(x['game_date']).strftime('%b %-d')} {x['result']} vs. {x['opponent']} ({x['reason']})."
+            for x in excluded or [] if x["team_id"] in {row["team_id"] for row in rows}
+        ],
     }
