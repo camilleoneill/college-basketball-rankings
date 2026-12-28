@@ -3,11 +3,12 @@
 1. Compare every team with ESPN's current standings (one request).
 2. Check game by game, on ESPN's team schedule, any team that differs or has played since
    the cutoff date (its standings record then includes games we deliberately left out).
-3. Leave out games ESPN marks as vacated or forfeited, for the affected team only. The
-   game still informs power ratings: it was played, and the opponent's result stands.
+3. Leave out games ESPN marks as vacated or forfeited. The affected team's record drops
+   the game; the opponent's result stands. Neither team's power rating uses it, because
+   ESPN removes the ineligible player's stats but keeps the score, so the box is wrong.
 4. If any record is still unexplained, stop. Nothing is ranked or published.
 
-Writes counts_in_record into data/clean/<season>/team_games.parquet, and
+Writes counts_in_record (and has_box = False for those games) into data/clean/<season>/team_games.parquet, and
 data/clean/<season>/record_report.json.
 """
 from __future__ import annotations
@@ -76,6 +77,7 @@ def run_verify(cfg: Config, client: EspnClient | None = None, today: date | None
         for gid, reason in result["exclude"].items():
             row = (tg["team_id"] == team) & (tg["game_id"] == gid)
             tg.loc[row, "counts_in_record"] = False
+            tg.loc[tg["game_id"] == gid, "has_box"] = False  # both teams: no power-rating use
             game = tg[row].iloc[0]
             excluded.append({"team_id": team, "team": names[team], "game_id": gid, "reason": reason,
                              "game_date": str(game["game_date"]), "opponent": game["opponent_name"],

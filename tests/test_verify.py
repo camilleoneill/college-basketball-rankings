@@ -36,7 +36,7 @@ LSU = {"events": [event("1", "11-14", True, "1-0"), event("2", "11-19", True, "1
 
 def team_games(wins, team="99"):
     return pd.DataFrame([{"game_id": str(i + 1), "game_date": date(2026, 11, 14 + i), "team_id": team,
-                          "team_name": "LSU Tigers", "opponent_name": f"Opp {i + 1}", "win": w}
+                          "team_name": "LSU Tigers", "opponent_name": f"Opp {i + 1}", "win": w, "has_box": True}
                          for i, w in enumerate(wins)])
 
 
@@ -109,11 +109,13 @@ def quiet(*_):
 
 
 def test_run_verify_marks_only_the_vacated_game(tmp_path):
-    cfg = make_cfg(tmp_path, team_games([True, True, True]))
-    report = run_verify(cfg, FakeClient({"99": "2-0"}, LSU), today=date(2026, 12, 28), log=quiet)
+    opponent = team_games([False, False, False], team="7")  # beaten each time; only game 2 is vacated
+    cfg = make_cfg(tmp_path, pd.concat([team_games([True, True, True]), opponent]))
+    report = run_verify(cfg, FakeClient({"99": "2-0", "7": "0-3"}, LSU), today=date(2026, 12, 28), log=quiet)
     saved = pd.read_parquet(tmp_path / "team_games.parquet")
-    assert list(saved["counts_in_record"]) == [True, False, True]
-    assert report["verified"] and report["official_records"] == {"99": "2-0"}
+    assert list(saved["counts_in_record"]) == [True, False, True, True, True, True]
+    assert list(saved["has_box"]) == [True, False, True] * 2  # out of both teams' power ratings
+    assert report["verified"] and report["official_records"] == {"99": "2-0", "7": "0-3"}
     assert report["excluded"][0]["reason"] == "LSU win vacated"
 
 
@@ -142,10 +144,10 @@ def test_publish_gate():
             check_rankings(ranks, report)
 
 
-def test_vacated_win_leaves_record_but_keeps_stats():
+def test_vacated_win_leaves_record_and_stats():
     stats = {s: 10 for s in ("fga", "fgm", "fg3a", "fg3m", "fta", "ftm", "oreb", "dreb", "tov")}
     tg = team_games([True, True]).assign(
         conference="SEC", opponent_id="7", opp_is_d1=True, location="H", points=80, opp_points=70, margin=10,
-        minutes=40, has_box=True, counts_in_record=[True, False], **stats, **{f"opp_{k}": v for k, v in stats.items()})
+        minutes=40, has_box=[True, False], counts_in_record=[True, False], **stats, **{f"opp_{k}": v for k, v in stats.items()})
     row = team_season(add_game_features(tg, as_of=date(2026, 11, 30))).iloc[0]
-    assert (row["wins"], row["losses"], row["stat_games"]) == (1, 0, 2)
+    assert (row["wins"], row["losses"], row["stat_games"]) == (1, 0, 1)

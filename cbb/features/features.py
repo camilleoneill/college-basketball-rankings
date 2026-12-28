@@ -112,7 +112,7 @@ def team_season(features: pd.DataFrame) -> pd.DataFrame:
     rows = []
     for team_id, g in features.groupby("team_id"):
         stat_games = g[g["opp_is_d1"] & g["has_box"]]
-        counted = g[g["counts_in_record"]]  # vacated games count for stats, not records
+        counted = g[g["counts_in_record"]]  # leaves out vacated games
         d1 = counted[counted["opp_is_d1"]]
         row = {
             "team_id": team_id,
