@@ -52,7 +52,7 @@
         "adj_orb_pct": 100,
         "adj_ftr": 30,
         "adj_opp_efg": 96,
-        "adj_opp_tov_pct": 40,
+        "adj_opp_tov_pct": 39,
         "adj_opp_orb_pct": 91,
         "adj_opp_ftr": 98
       }
@@ -129,7 +129,7 @@
       "adj_d": 89.0,
       "adj_tempo": 70.8,
       "power_rank": 3,
-      "sos_rank": 191,
+      "sos_rank": 190,
       "quadrants": [
         [
           3,
@@ -174,7 +174,7 @@
       "conference": "Big Ten",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
       "record": "14-0",
-      "score": 2.193,
+      "score": 2.194,
       "wab": 2.55,
       "resume_rank": 1,
       "adj_em": 30.0,
@@ -339,7 +339,7 @@
       "adj_em": 31.1,
       "adj_o": 125.2,
       "adj_d": 94.2,
-      "adj_tempo": 72.7,
+      "adj_tempo": 72.8,
       "power_rank": 9,
       "sos_rank": 6,
       "quadrants": [
@@ -445,7 +445,7 @@
       "conference": "Big Ten",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
       "record": "13-1",
-      "score": 2.029,
+      "score": 2.028,
       "wab": 1.94,
       "resume_rank": 7,
       "adj_em": 28.6,
@@ -475,7 +475,7 @@
       "best_wins": [
         "W 69-63 vs #20 Texas Tech (N)",
         "W 77-65 at #69 California",
-        "W 81-75 at #79 Oregon"
+        "W 81-75 at #82 Oregon"
       ],
       "worst_losses": [
         "L 74-78 vs #6 Utah State (N)"
@@ -530,7 +530,7 @@
       "best_wins": [
         "W 86-82 vs #15 West Virginia (N)",
         "W 89-69 vs #42 Kentucky (N)",
-        "W 97-64 vs #52 Missouri (N)"
+        "W 90-82 vs #50 Ohio State (N)"
       ],
       "worst_losses": [
         "L 77-84 at #18 UConn",
@@ -542,7 +542,7 @@
         "adj_orb_pct": 92,
         "adj_ftr": 95,
         "adj_opp_efg": 99,
-        "adj_opp_tov_pct": 52,
+        "adj_opp_tov_pct": 51,
         "adj_opp_orb_pct": 88,
         "adj_opp_ftr": 79
       }
@@ -616,7 +616,7 @@
       "resume_rank": 17,
       "adj_em": 33.3,
       "adj_o": 123.9,
-      "adj_d": 90.6,
+      "adj_d": 90.7,
       "adj_tempo": 69.0,
       "power_rank": 4,
       "sos_rank": 133,
@@ -654,7 +654,7 @@
         "adj_opp_efg": 93,
         "adj_opp_tov_pct": 92,
         "adj_opp_orb_pct": 93,
-        "adj_opp_ftr": 76
+        "adj_opp_ftr": 75
       }
     },
     {
@@ -777,7 +777,7 @@
       "conference": "Big Ten",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
       "record": "12-1",
-      "score": 1.861,
+      "score": 1.862,
       "wab": 1.73,
       "resume_rank": 9,
       "adj_em": 24.1,
@@ -837,7 +837,7 @@
       "resume_rank": 19,
       "adj_em": 29.4,
       "adj_o": 124.1,
-      "adj_d": 94.8,
+      "adj_d": 94.7,
       "adj_tempo": 69.6,
       "power_rank": 16,
       "sos_rank": 169,
@@ -887,7 +887,7 @@
       "conference": "Big 12",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
       "record": "12-2",
-      "score": 1.85,
+      "score": 1.851,
       "wab": 0.96,
       "resume_rank": 20,
       "adj_em": 29.5,
@@ -982,10 +982,10 @@
       "factors": {
         "adj_efg": 100,
         "adj_tov_pct": 94,
-        "adj_orb_pct": 76,
+        "adj_orb_pct": 75,
         "adj_ftr": 7,
         "adj_opp_efg": 87,
-        "adj_opp_tov_pct": 55,
+        "adj_opp_tov_pct": 54,
         "adj_opp_orb_pct": 89,
         "adj_opp_ftr": 96
       }
@@ -1000,7 +1000,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
       "record": "12-2",
       "score": 1.828,
-      "wab": 1.1,
+      "wab": 1.09,
       "resume_rank": 18,
       "adj_em": 27.7,
       "adj_o": 120.8,
@@ -1110,8 +1110,8 @@
       "conference": "Big 12",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
       "record": "9-3",
-      "score": 1.662,
-      "wab": 0.24,
+      "score": 1.661,
+      "wab": 0.23,
       "resume_rank": 30,
       "adj_em": 28.1,
       "adj_o": 112.3,
@@ -1140,7 +1140,7 @@
       "best_wins": [
         "W 84-78 vs #1 Illinois",
         "W 78-75 vs #27 San Diego St (N)",
-        "W 62-59 vs #79 Oregon (N)"
+        "W 62-59 vs #82 Oregon (N)"
       ],
       "worst_losses": [
         "L 64-72 vs #44 Louisville (N)",
@@ -1154,7 +1154,7 @@
         "adj_ftr": 42,
         "adj_opp_efg": 98,
         "adj_opp_tov_pct": 100,
-        "adj_opp_orb_pct": 80,
+        "adj_opp_orb_pct": 79,
         "adj_opp_ftr": 32
       }
     },
@@ -1175,7 +1175,7 @@
       "adj_d": 95.6,
       "adj_tempo": 70.9,
       "power_rank": 41,
-      "sos_rank": 132,
+      "sos_rank": 131,
       "quadrants": [
         [
           1,
@@ -1196,7 +1196,7 @@
       ],
       "best_wins": [
         "W 74-61 at #52 Missouri",
-        "W 76-64 at #80 Butler",
+        "W 76-64 at #79 Butler",
         "W 71-64 vs #56 DePaul (N)"
       ],
       "worst_losses": [
@@ -1281,7 +1281,7 @@
       "record": "10-2",
       "score": 1.591,
       "wab": 0.42,
-      "resume_rank": 26,
+      "resume_rank": 25,
       "adj_em": 24.1,
       "adj_o": 118.9,
       "adj_d": 94.8,
@@ -1432,7 +1432,7 @@
       "factors": {
         "adj_efg": 91,
         "adj_tov_pct": 85,
-        "adj_orb_pct": 79,
+        "adj_orb_pct": 80,
         "adj_ftr": 33,
         "adj_opp_efg": 75,
         "adj_opp_tov_pct": 89,
@@ -1507,13 +1507,13 @@
       "record": "12-1",
       "score": 1.471,
       "wab": 0.42,
-      "resume_rank": 25,
+      "resume_rank": 26,
       "adj_em": 19.7,
       "adj_o": 115.1,
       "adj_d": 95.5,
       "adj_tempo": 69.7,
       "power_rank": 37,
-      "sos_rank": 175,
+      "sos_rank": 174,
       "quadrants": [
         [
           0,
@@ -1560,7 +1560,7 @@
       "conference": "Big 12",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png",
       "record": "11-2",
-      "score": 1.455,
+      "score": 1.456,
       "wab": 0.28,
       "resume_rank": 28,
       "adj_em": 20.2,
@@ -1568,7 +1568,7 @@
       "adj_d": 99.5,
       "adj_tempo": 69.8,
       "power_rank": 35,
-      "sos_rank": 151,
+      "sos_rank": 150,
       "quadrants": [
         [
           3,
@@ -1598,10 +1598,10 @@
       ],
       "factors": {
         "adj_efg": 79,
-        "adj_tov_pct": 86,
+        "adj_tov_pct": 87,
         "adj_orb_pct": 77,
         "adj_ftr": 99,
-        "adj_opp_efg": 57,
+        "adj_opp_efg": 56,
         "adj_opp_tov_pct": 93,
         "adj_opp_orb_pct": 39,
         "adj_opp_ftr": 85
@@ -1616,7 +1616,7 @@
       "conference": "ACC",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
       "record": "12-2",
-      "score": 1.441,
+      "score": 1.442,
       "wab": 0.51,
       "resume_rank": 23,
       "adj_em": 17.9,
@@ -1624,7 +1624,7 @@
       "adj_d": 97.3,
       "adj_tempo": 71.6,
       "power_rank": 48,
-      "sos_rank": 111,
+      "sos_rank": 109,
       "quadrants": [
         [
           2,

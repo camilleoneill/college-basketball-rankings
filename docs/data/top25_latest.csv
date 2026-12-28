@@ -1,26 +1,26 @@
 rank,team_name,conference,wins,losses,resume_rank,wab,power_rank,adj_em,q1_w,q1_l,best_wins,worst_losses
-1,Illinois,Big Ten,11,1,5,2.2144821132226062,1,47.79425194298224,3,1,W 99-78 at #8 Duke; W 90-68 vs #18 UConn (N); W 91-77 at #34 Minnesota,L 78-84 at #20 Texas Tech
-2,Houston,Big 12,12,1,3,2.3783368663126327,2,36.15747983389056,3,1,W 92-83 vs #5 Kansas (N); W 86-76 vs #21 Florida (N); W 84-78 vs #38 Alabama (N),L 63-76 vs #11 LSU (N)
-3,Vanderbilt,SEC,13,0,8,1.9184740134906955,3,34.98564464035168,3,0,W 72-66 at #50 Ohio State; W 82-67 at #57 Notre Dame; W 87-70 at #69 California,
-4,Indiana,Big Ten,14,0,1,2.547233926297663,12,30.042395907961208,4,0,W 91-71 at #33 Iowa; W 83-80 vs #30 Syracuse (N); W 90-76 vs #42 Kentucky (N),
-5,LSU,SEC,12,0,2,2.462156158084003,11,30.62547718342023,3,0,W 76-63 vs #2 Houston (N); W 81-80 at #24 Gonzaga; W 95-86 vs #48 SMU (N),
-6,Texas,SEC,13,0,4,2.2280125366839667,7,31.605308112962717,3,0,W 85-80 vs #10 Miami (N); W 77-64 at #44 Louisville; W 75-72 vs #32 Baylor (N),
-7,Arizona,Big 12,11,2,6,2.0512725320507172,9,31.070514213245687,4,2,W 84-73 vs #17 Ole Miss (N); W 80-69 at #29 Auburn; W 85-79 vs #18 UConn,L 75-84 vs #4 UCLA (N); L 62-64 at #22 St John's
-8,Duke,ACC,11,2,12,1.592464976686517,8,31.392498250581767,3,2,W 74-63 at #21 Florida; W 77-63 vs #18 UConn (N); W 68-48 vs #20 Texas Tech (N),L 73-79 vs #28 Michigan St (N); L 78-99 vs #1 Illinois
-9,USC,Big Ten,13,1,7,1.9440883960963982,19,28.585780640136406,2,1,W 69-63 vs #20 Texas Tech (N); W 77-65 at #69 California; W 81-75 at #79 Oregon,L 74-78 vs #6 Utah State (N)
-10,Kansas,Big 12,11,2,13,1.4655434600709483,5,31.8180560797947,3,2,W 86-82 vs #15 West Virginia (N); W 89-69 vs #42 Kentucky (N); W 97-64 vs #52 Missouri (N),L 77-84 at #18 UConn; L 83-92 vs #2 Houston (N)
-11,Virginia,ACC,12,1,10,1.637157229066935,13,29.99014532726268,3,0,W 60-54 vs #14 Marquette (N); W 70-59 vs #18 UConn (N); W 91-72 vs #46 Arkansas (N),L 73-76 vs #42 Kentucky
-12,UCLA,Big Ten,12,1,17,1.177003926483785,4,33.29586678953315,2,0,W 84-75 vs #9 Arizona (N); W 89-81 vs #24 Gonzaga (N); W 91-78 at #104 Washington,L 70-85 vs #55 Saint Mary's (N)
-13,Florida,SEC,11,2,11,1.604113470032765,21,28.07290380673787,4,2,W 77-67 vs #10 Miami (N); W 85-72 vs #15 West Virginia (N); W 81-72 at #71 Florida St,L 63-74 vs #8 Duke; L 76-86 vs #2 Houston (N)
-14,Ole Miss,SEC,12,1,15,1.3240347518958298,17,29.28690655258228,3,1,W 73-63 vs #23 BYU (N); W 72-66 at #49 Virginia Tech; W 84-66 vs #36 NC State (N),L 73-84 vs #9 Arizona (N)
-15,Michigan St,Big Ten,12,1,9,1.7314486033042256,28,24.054875938473472,3,1,W 79-73 vs #8 Duke (N); W 76-74 vs #24 Gonzaga (N); W 70-67 vs #46 Arkansas (N),L 46-61 at #39 Tennessee
-16,Nebraska,Big Ten,12,1,19,1.0266801686704876,16,29.388065458971894,1,0,W 78-73 at #45 Creighton; W 83-75 vs #52 Missouri (N); W 67-58 vs #66 Providence (N),L 75-85 vs #50 Ohio State
-17,West Virginia,Big 12,12,2,20,0.9596122638223686,15,29.526737345236228,2,2,W 76-70 vs #29 Auburn (N); W 93-59 vs #41 Pitt (N); W 83-69 vs #51 Wake Forest (N),L 72-85 vs #21 Florida (N); L 82-86 vs #5 Kansas (N)
-18,Utah State,Pac-12,11,2,22,0.603344468901996,6,31.61603003792736,3,1,W 95-82 at #23 BYU; W 78-74 vs #19 USC (N); W 93-59 vs #48 SMU (N),L 66-78 vs #53 G Washington (N); L 71-77 at #65 New Mexico
-19,St John's,Big East,12,2,18,1.0955409438684005,22,27.669353000552604,4,2,W 64-62 vs #9 Arizona; W 80-75 vs #26 Iowa State (N); W 75-68 at #59 Seton Hall,L 90-93 vs #44 Louisville (N); L 83-90 vs #38 Alabama (N)
-20,Texas A&M,SEC,12,1,16,1.189085620472758,31,22.079623282139295,3,0,W 78-76 vs #14 Marquette (N); W 97-92 at #35 TCU; W 88-69 vs #25 Oklahoma St,L 83-88 vs #61 Xavier (N)
-21,Texas Tech,Big 12,9,3,30,0.23511881998062312,20,28.10253994798161,2,3,W 84-78 vs #1 Illinois; W 78-75 vs #27 San Diego St (N); W 62-59 vs #79 Oregon (N),L 64-72 vs #44 Louisville (N); L 63-69 vs #19 USC (N); L 48-68 vs #8 Duke (N)
-22,Pitt,ACC,13,1,14,1.3485290667242282,41,19.176159877646896,1,1,W 74-61 at #52 Missouri; W 76-64 at #80 Butler; W 71-64 vs #56 DePaul (N),L 59-93 vs #15 West Virginia (N)
-23,UConn,Big East,9,4,31,0.06837410568116531,18,28.72983125567383,1,4,W 84-77 vs #5 Kansas; W 85-77 vs #58 Michigan (N); W 84-68 vs #50 Ohio State,L 59-70 vs #13 Virginia (N); L 63-77 vs #8 Duke (N); L 79-85 at #9 Arizona
-24,San Diego St,Pac-12,10,2,26,0.4231692481242306,27,24.085220409982384,1,2,W 70-69 vs #23 BYU (N); W 77-66 vs #70 Colorado (N); W 75-71 vs #91 Maryland (N),L 68-81 vs #26 Iowa State (N); L 75-78 vs #20 Texas Tech (N)
-25,Miami,ACC,11,3,42,-0.45836981917749464,10,30.71923081330256,1,3,W 87-81 vs #38 Alabama (N); W 97-70 vs #58 Michigan (N); W 101-68 vs #38 Alabama,L 71-84 vs #35 TCU (N); L 67-77 vs #21 Florida (N); L 80-85 vs #7 Texas (N)
+1,Illinois,Big Ten,11,1,5,2.2143936211019275,1,47.79450728726802,3,1,W 99-78 at #8 Duke; W 90-68 vs #18 UConn (N); W 91-77 at #34 Minnesota,L 78-84 at #20 Texas Tech
+2,Houston,Big 12,12,1,3,2.3783510590120525,2,36.158356957591764,3,1,W 92-83 vs #5 Kansas (N); W 86-76 vs #21 Florida (N); W 84-78 vs #38 Alabama (N),L 63-76 vs #11 LSU (N)
+3,Vanderbilt,SEC,13,0,8,1.918795967374304,3,34.995896441188236,3,0,W 72-66 at #50 Ohio State; W 82-67 at #57 Notre Dame; W 87-70 at #69 California,
+4,Indiana,Big Ten,14,0,1,2.5471081273090617,12,30.042693049458762,4,0,W 91-71 at #33 Iowa; W 83-80 vs #30 Syracuse (N); W 90-76 vs #42 Kentucky (N),
+5,LSU,SEC,12,0,2,2.4622746917420337,11,30.626420800040194,3,0,W 76-63 vs #2 Houston (N); W 81-80 at #24 Gonzaga; W 95-86 vs #48 SMU (N),
+6,Texas,SEC,13,0,4,2.2278659280363318,7,31.605556637651958,3,0,W 85-80 vs #10 Miami (N); W 77-64 at #44 Louisville; W 75-72 vs #32 Baylor (N),
+7,Arizona,Big 12,11,2,6,2.0512194376597828,9,31.071179881276606,4,2,W 84-73 vs #17 Ole Miss (N); W 80-69 at #29 Auburn; W 85-79 vs #18 UConn,L 75-84 vs #4 UCLA (N); L 62-64 at #22 St John's
+8,Duke,ACC,11,2,12,1.5921894476159686,8,31.39212290577963,3,2,W 74-63 at #21 Florida; W 77-63 vs #18 UConn (N); W 68-48 vs #20 Texas Tech (N),L 73-79 vs #28 Michigan St (N); L 78-99 vs #1 Illinois
+9,USC,Big Ten,13,1,7,1.9416763599395588,19,28.578080349657057,2,1,W 69-63 vs #20 Texas Tech (N); W 77-65 at #69 California; W 81-75 at #82 Oregon,L 74-78 vs #6 Utah State (N)
+10,Kansas,Big 12,11,2,13,1.4653352185656912,5,31.815108881296823,3,2,W 86-82 vs #15 West Virginia (N); W 89-69 vs #42 Kentucky (N); W 90-82 vs #50 Ohio State (N),L 77-84 at #18 UConn; L 83-92 vs #2 Houston (N)
+11,Virginia,ACC,12,1,10,1.6368737654876004,13,29.98957734787541,3,0,W 60-54 vs #14 Marquette (N); W 70-59 vs #18 UConn (N); W 91-72 vs #46 Arkansas (N),L 73-76 vs #42 Kentucky
+12,UCLA,Big Ten,12,1,17,1.1753088400437641,4,33.28830647934578,2,0,W 84-75 vs #9 Arizona (N); W 89-81 vs #24 Gonzaga (N); W 91-78 at #104 Washington,L 70-85 vs #55 Saint Mary's (N)
+13,Florida,SEC,11,2,11,1.604096150087426,21,28.07346723302554,4,2,W 77-67 vs #10 Miami (N); W 85-72 vs #15 West Virginia (N); W 81-72 at #71 Florida St,L 63-74 vs #8 Duke; L 76-86 vs #2 Houston (N)
+14,Ole Miss,SEC,12,1,15,1.3239620809888737,17,29.287513649269556,3,1,W 73-63 vs #23 BYU (N); W 72-66 at #49 Virginia Tech; W 84-66 vs #36 NC State (N),L 73-84 vs #9 Arizona (N)
+15,Michigan St,Big Ten,12,1,9,1.73140496495754,28,24.055572128573303,3,1,W 79-73 vs #8 Duke (N); W 76-74 vs #24 Gonzaga (N); W 70-67 vs #46 Arkansas (N),L 46-61 at #39 Tennessee
+16,Nebraska,Big Ten,12,1,19,1.0268056640729224,16,29.3965311707678,1,0,W 78-73 at #45 Creighton; W 83-75 vs #52 Missouri (N); W 67-58 vs #66 Providence (N),L 75-85 vs #50 Ohio State
+17,West Virginia,Big 12,12,2,20,0.9601008924847114,15,29.528906721605978,2,2,W 76-70 vs #29 Auburn (N); W 93-59 vs #41 Pitt (N); W 83-69 vs #51 Wake Forest (N),L 72-85 vs #21 Florida (N); L 82-86 vs #5 Kansas (N)
+18,Utah State,Pac-12,11,2,22,0.6032778266520318,6,31.61577673352562,3,1,W 95-82 at #23 BYU; W 78-74 vs #19 USC (N); W 93-59 vs #48 SMU (N),L 66-78 vs #53 G Washington (N); L 71-77 at #65 New Mexico
+19,St John's,Big East,12,2,18,1.0936622424835707,22,27.662394426905223,4,2,W 64-62 vs #9 Arizona; W 80-75 vs #26 Iowa State (N); W 75-68 at #59 Seton Hall,L 90-93 vs #44 Louisville (N); L 83-90 vs #38 Alabama (N)
+20,Texas A&M,SEC,12,1,16,1.1890001864954636,31,22.080592992677936,3,0,W 78-76 vs #14 Marquette (N); W 97-92 at #35 TCU; W 88-69 vs #25 Oklahoma St,L 83-88 vs #61 Xavier (N)
+21,Texas Tech,Big 12,9,3,30,0.2328654351312648,20,28.09468989514481,2,3,W 84-78 vs #1 Illinois; W 78-75 vs #27 San Diego St (N); W 62-59 vs #82 Oregon (N),L 64-72 vs #44 Louisville (N); L 63-69 vs #19 USC (N); L 48-68 vs #8 Duke (N)
+22,Pitt,ACC,13,1,14,1.3485201610386661,41,19.176638083644903,1,1,W 74-61 at #52 Missouri; W 76-64 at #79 Butler; W 71-64 vs #56 DePaul (N),L 59-93 vs #15 West Virginia (N)
+23,UConn,Big East,9,4,31,0.06816455592947501,18,28.72894849771646,1,4,W 84-77 vs #5 Kansas; W 85-77 vs #58 Michigan (N); W 84-68 vs #50 Ohio State,L 59-70 vs #13 Virginia (N); L 63-77 vs #8 Duke (N); L 79-85 at #9 Arizona
+24,San Diego St,Pac-12,10,2,25,0.4235718494503453,27,24.08483911242746,1,2,W 70-69 vs #23 BYU (N); W 77-66 vs #70 Colorado (N); W 75-71 vs #91 Maryland (N),L 68-81 vs #26 Iowa State (N); L 75-78 vs #20 Texas Tech (N)
+25,Miami,ACC,11,3,42,-0.45828359498997384,10,30.719897051225544,1,3,W 87-81 vs #38 Alabama (N); W 97-70 vs #58 Michigan (N); W 101-68 vs #38 Alabama,L 71-84 vs #35 TCU (N); L 67-77 vs #21 Florida (N); L 80-85 vs #7 Texas (N)
