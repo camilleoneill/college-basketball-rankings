@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-20",
-  "prev_as_of": "2026-12-17",
+  "prev_as_of": "2026-12-13",
   "teams": [
     {
       "rank": 1,
@@ -220,7 +220,7 @@
     },
     {
       "rank": 5,
-      "prev_rank": 5,
+      "prev_rank": 6,
       "team_id": "99",
       "name": "LSU",
       "nickname": "Tigers",
@@ -382,7 +382,7 @@
     },
     {
       "rank": 8,
-      "prev_rank": 6,
+      "prev_rank": 5,
       "team_id": "30",
       "name": "USC",
       "nickname": "Trojans",
@@ -603,7 +603,7 @@
     },
     {
       "rank": 12,
-      "prev_rank": 15,
+      "prev_rank": 14,
       "team_id": "258",
       "name": "Virginia",
       "nickname": "Cavaliers",
@@ -658,7 +658,7 @@
     },
     {
       "rank": 13,
-      "prev_rank": 12,
+      "prev_rank": 17,
       "team_id": "158",
       "name": "Nebraska",
       "nickname": "Cornhuskers",
@@ -713,7 +713,7 @@
     },
     {
       "rank": 14,
-      "prev_rank": 17,
+      "prev_rank": 18,
       "team_id": "145",
       "name": "Ole Miss",
       "nickname": "Rebels",
@@ -768,7 +768,7 @@
     },
     {
       "rank": 15,
-      "prev_rank": 14,
+      "prev_rank": 13,
       "team_id": "57",
       "name": "Florida",
       "nickname": "Gators",
@@ -824,7 +824,7 @@
     },
     {
       "rank": 16,
-      "prev_rank": 16,
+      "prev_rank": 15,
       "team_id": "277",
       "name": "West Virginia",
       "nickname": "Mountaineers",
@@ -880,7 +880,7 @@
     },
     {
       "rank": 17,
-      "prev_rank": 13,
+      "prev_rank": 12,
       "team_id": "150",
       "name": "Duke",
       "nickname": "Blue Devils",
@@ -936,7 +936,7 @@
     },
     {
       "rank": 18,
-      "prev_rank": 22,
+      "prev_rank": 20,
       "team_id": "127",
       "name": "Michigan State",
       "nickname": "Spartans",
@@ -991,7 +991,7 @@
     },
     {
       "rank": 19,
-      "prev_rank": 18,
+      "prev_rank": 19,
       "team_id": "2641",
       "name": "Texas Tech",
       "nickname": "Red Raiders",
@@ -1047,7 +1047,7 @@
     },
     {
       "rank": 20,
-      "prev_rank": 19,
+      "prev_rank": 16,
       "team_id": "245",
       "name": "Texas A&M",
       "nickname": "Aggies",
@@ -1158,7 +1158,7 @@
     },
     {
       "rank": 22,
-      "prev_rank": 21,
+      "prev_rank": 22,
       "team_id": "221",
       "name": "Pittsburgh",
       "nickname": "Panthers",
@@ -1213,7 +1213,7 @@
     },
     {
       "rank": 23,
-      "prev_rank": 25,
+      "prev_rank": 26,
       "team_id": "2390",
       "name": "Miami",
       "nickname": "Hurricanes",
@@ -1270,7 +1270,7 @@
     },
     {
       "rank": 24,
-      "prev_rank": 20,
+      "prev_rank": 21,
       "team_id": "41",
       "name": "UConn",
       "nickname": "Huskies",
@@ -1327,7 +1327,7 @@
     },
     {
       "rank": 25,
-      "prev_rank": 32,
+      "prev_rank": 33,
       "team_id": "21",
       "name": "San Diego State",
       "nickname": "Aztecs",
@@ -1440,7 +1440,7 @@
     },
     {
       "rank": 27,
-      "prev_rank": 28,
+      "prev_rank": 27,
       "team_id": "2132",
       "name": "Cincinnati",
       "nickname": "Bearcats",
@@ -1495,7 +1495,7 @@
     },
     {
       "rank": 28,
-      "prev_rank": 30,
+      "prev_rank": 29,
       "team_id": "2550",
       "name": "Seton Hall",
       "nickname": "Pirates",
@@ -1550,7 +1550,7 @@
     },
     {
       "rank": 29,
-      "prev_rank": 27,
+      "prev_rank": 28,
       "team_id": "2628",
       "name": "TCU",
       "nickname": "Horned Frogs",
@@ -1606,7 +1606,7 @@
     },
     {
       "rank": 30,
-      "prev_rank": 29,
+      "prev_rank": 30,
       "team_id": "204",
       "name": "Oregon State",
       "nickname": "Beavers",
@@ -1663,6 +1663,11 @@
       "name": "BYU",
       "prev_rank": 24,
       "rank": 26
+    },
+    {
+      "name": "High Point",
+      "prev_rank": 25,
+      "rank": 40
     }
   ],
   "home_edge_points": 3.8,
